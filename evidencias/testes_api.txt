@@ -1,0 +1,12 @@
+504
+{'detail': 'O serviço de IA excedeu o tempo limite de resposta.'}
+Teste de timeout do LLM aprovado.
+503
+{'detail': 'Não foi possível comunicar-se com o serviço de IA.'}
+Teste de falha de comunicação aprovado.
+502
+{'detail': 'Ocorreu uma falha no serviço de IA.'}
+Teste de falha do provedor aprovado.
+500
+{'detail': 'Ocorreu um erro interno na execução do agente.'}
+Teste de erro interno aprovado.
