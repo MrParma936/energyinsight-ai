@@ -1,0 +1,20 @@
+
+--- TESTES DE CLASSIFICAÇÃO ---
+Consumo: 0 kWh | Percentual: 0.000% | Esperado: normal | Obtido: normal | APROVADO
+Consumo: 799.99 kWh | Percentual: 79.999% | Esperado: normal | Obtido: normal | APROVADO
+Consumo: 800 kWh | Percentual: 80.000% | Esperado: atenção | Obtido: atenção | APROVADO
+Consumo: 999.99 kWh | Percentual: 99.999% | Esperado: atenção | Obtido: atenção | APROVADO
+Consumo: 1000 kWh | Percentual: 100.000% | Esperado: crítico | Obtido: crítico | APROVADO
+Testes de classificação aprovados.
+
+--- TESTE DE TIMEOUT ---
+{'ok': False, 'erro': 'timeout', 'mensagem': 'A API excedeu o tempo limite de resposta.'}
+Teste de timeout aprovado.
+
+--- TESTE DE DADOS INVÁLIDOS ---
+{'ok': False, 'erro': 'dados_invalidos', 'mensagem': 'A API retornou dados em formato inválido.'}
+Teste de dados inválidos aprovado.
+
+--- TESTE DE JSON MALFORMADO ---
+{'ok': False, 'erro': 'dados_invalidos', 'mensagem': 'A API retornou dados em formato inválido.'}
+Teste de JSON malformado aprovado.
