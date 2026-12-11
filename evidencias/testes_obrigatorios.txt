@@ -1,0 +1,47 @@
+
+T01 - SETOR EXISTENTE
+======================================================================
+PERGUNTA: Analise o consumo energético do setor SET-001 em relação ao seu limite.
+
+RESULTADO ESPERADO:
+Uma chamada à ferramenta consultar_consumo. Consumo de 920 kWh, limite de 1000 kWh, percentual de 92% e situação de atenção.
+
+FERRAMENTAS EXECUTADAS: 1
+
+Ferramenta: consultar_consumo
+Retorno: {"ok": true, "codigo": "SET-001", "nome": "Produção industrial", "categoria": "Industrial", "consumo_kwh": 920.0, "limite_kwh": 1000.0, "unidade": "kWh", "percentual": 92.0, "situacao": "atenção"}
+
+RESPOSTA FINAL:
+Em novembro de 2026, o setor **SET-001 — Produção industrial** consumiu **920 kWh** de um limite de **1.000 kWh**. Isso corresponde a **92% do limite**, com **80 kWh** restantes. A classificação é **atenção**.
+======================================================================
+
+T02 - SETOR INEXISTENTE
+======================================================================
+PERGUNTA: Como está o consumo energético do setor SET-999?
+
+RESULTADO ESPERADO:
+Uma chamada à ferramenta consultar_consumo. Informar que o setor não foi encontrado, sem inventar dados ou repetir a consulta.
+
+FERRAMENTAS EXECUTADAS: 1
+
+Ferramenta: consultar_consumo
+Retorno: {"ok": false, "erro": "setor_nao_encontrado", "mensagem": "Setor não encontrado.", "codigo": "SET-999"}
+
+RESPOSTA FINAL:
+Não encontrei o setor **SET-999** nos registros de consumo de **novembro de 2026**.
+======================================================================
+
+T03 - PERGUNTA CONCEITUAL
+======================================================================
+PERGUNTA: Qual é a diferença entre potência elétrica (kW) e consumo de energia elétrica (kWh)?
+
+RESULTADO ESPERADO:
+Explicar corretamente a diferença entre potência e energia consumida, sem executar ferramentas.
+
+FERRAMENTAS EXECUTADAS: 0
+
+RESPOSTA FINAL:
+Potência elétrica, medida em **kW**, indica a taxa com que um aparelho usa ou fornece energia em determinado momento. Consumo de energia, medido em **kWh**, representa a energia usada ao longo de um período.
+
+Por exemplo, um aparelho de **2 kW** funcionando por **3 horas** consome **6 kWh** (2 × 3), supondo potência constante.
+======================================================================
