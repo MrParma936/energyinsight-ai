@@ -562,11 +562,7 @@ A documentação completa, incluindo entradas, resultados esperados, resultados 
 - A importação do workflow em uma nova instância independente do n8n não foi validada.
 - A aprovação dos 22 cenários planejados não representa cobertura integral do código ou garantia de comportamento correto diante de todas as possíveis solicitações.
 
-## 13. Vídeo demonstrativo
-
-Link a ser disponibilizado após a gravação.
-
-## 14. Considerações finais
+## 13. Considerações finais
 
 O EnergyInsight AI demonstra a integração entre modelos de linguagem, ferramentas Python, APIs HTTP e automações externas, mantendo o controle principal da execução no LangGraph.
 
